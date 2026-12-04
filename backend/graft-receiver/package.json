@@ -1,0 +1,7 @@
+{
+  "name": "omnisync-graft-receiver",
+  "version": "1.0.0",
+  "description": "Graftcode Receiver for OmniSync",
+  "main": "index.js",
+  "type": "commonjs"
+}

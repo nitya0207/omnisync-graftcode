@@ -1,0 +1,10 @@
+{
+  "name": "omnisync-backend",
+  "version": "1.0.0",
+  "description": "Backend services for OmniSync",
+  "main": "index.js",
+  "type": "commonjs",
+  "dependencies": {
+    "@graft/npm-omnisync-graft-receiver": "^1.0.0"
+  }
+}
